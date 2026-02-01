@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiblioCubil</title>
+    <meta name="description" content="Una colección curada de lecturas esenciales.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="header-content">
+            <h1 class="logo">Libros del cubículo de matemáticas </h1>
+        </div>
+    </header>
+
+    <main id="main-container">
+    </main>
+
+    <template id="space-templeate">
+        <h2 class="category"></h2>
+        <div class="iframe-container">
+            <div class="content-frame">
+                <div class="iframe-body gallery-container" id=""></div>
+            </div>
+        </div>
+    </template>
+
+    <template id="book-template">
+        <article class="book-card">
+            <div class="card-image-wrapper">
+                <img src="" alt="" class="book-cover" loading="lazy">
+            </div>
+            <div class="book-info">
+                <h2 class="book-title"></h2>
+                <h3 class="book-author"></h3>
+                <p class="book-desc"></p>
+            </div>
+        </article>
+    </template>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Librería del cubiculo de matemáticas Diseño Minimalista.</p>
+    </footer>
+
+    <script src="load.js"></script>
+    <script src="show.js"></script>
+</body>
+
+</html>

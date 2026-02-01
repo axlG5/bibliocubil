@@ -1,0 +1,1432 @@
+{
+    "matematicas": [
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152606.jpg",
+            "titulo": "Probabilidad: Teoría y 500 problemas resueltos",
+            "autor": "Seymour Lipschutz",
+            "descripcion": "Guía clásica con enfoque práctico que cubre espacios muestrales, probabilidad condicional y variables aleatorias mediante la resolución intensiva de ejercicios."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152620.jpg",
+            "titulo": "Estadística: Teoría y 875 problemas resueltos",
+            "autor": "Murray R. Spiegel",
+            "descripcion": "Pilar de la enseñanza técnica que abarca desde estadística descriptiva hasta inferencial, destacando por su claridad y gran cantidad de problemas prácticos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152639.jpg",
+            "titulo": "Probability, Random Variables, and Stochastic Processes",
+            "autor": "Athanasios Papoulis",
+            "descripcion": "Referencia avanzada para ingeniería eléctrica que explora la teoría de probabilidad aplicada a señales, sistemas lineales y procesos aleatorios."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152952.jpg",
+            "titulo": "Finite-Dimensional Vector Spaces",
+            "autor": "Paul R. Halmos",
+            "descripcion": "Presentación abstracta y geométrica del álgebra lineal, preparando al lector para temas avanzados como el análisis funcional y espacios de Hilbert."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153002.jpg",
+            "titulo": "Álgebra y Trigonometría con Geometría Analítica",
+            "autor": "Earl W. Swokowski y Jeffery A. Cole",
+            "descripcion": "Texto fundamental que cubre funciones, sistemas de ecuaciones y geometría analítica con un diseño visual claro para estudiantes de bachillerato y universidad."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153013.jpg",
+            "titulo": "Calculus with Analytic Geometry",
+            "autor": "Robert Ellis y Denny Gulick",
+            "descripcion": "Exhaustivo manual de cálculo diferencial e integral que combina rigor matemático con aplicaciones geométricas en múltiples dimensiones."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153028.jpg",
+            "titulo": "Los elementos del lenguaje de la matemática 1: Lógica y teoría de conjuntos",
+            "autor": "Arturo Fregoso",
+            "descripcion": "Introducción a la estructura del pensamiento matemático formal a través de la lógica simbólica y los fundamentos de la teoría de conjuntos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152341.jpg",
+            "titulo": "Matemáticas Avanzadas para Ingeniería (Volumen 1)",
+            "autor": "Erwin Kreyszig",
+            "descripcion": "Un texto fundamental que cubre ecuaciones diferenciales ordinarias, álgebra lineal y análisis vectorial, diseñado para resolver problemas complejos en ingeniería y física."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152348.jpg",
+            "titulo": "Matemáticas Avanzadas para Ingeniería (Volumen 2)",
+            "autor": "Erwin Kreyszig",
+            "descripcion": "Continuación del curso de Kreyszig que se enfoca en el análisis de Fourier, series, transformadas y análisis complejo, esenciales para el estudio de señales y sistemas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152416.jpg",
+            "titulo": "Cálculo de una Variable: Trascendentes Tempranas",
+            "autor": "James Stewart",
+            "descripcion": "Reconocido por su precisión matemática y ejemplos del mundo real, este libro guía al estudiante a través de límites, derivadas e integrales de funciones trascendentes."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152528.jpg",
+            "titulo": "Cálculo de Varias Variables: Trascendentes Tempranas",
+            "autor": "James Stewart",
+            "descripcion": "Explora el cálculo en dimensiones superiores, incluyendo vectores, derivadas parciales e integrales múltiples, con el enfoque didáctico característico de Stewart."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152542.jpg",
+            "titulo": "Álgebra Lineal con Aplicaciones",
+            "autor": "Gareth Williams",
+            "descripcion": "Presenta conceptos abstractos de álgebra lineal de manera accesible, integrando numerosas aplicaciones en diversas áreas de la ciencia y la tecnología."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152402.jpg",
+            "titulo": "A Treatise on Bessel Functions and Their Applications to Physics",
+            "autor": "Andrew Gray y G. B. Mathews",
+            "descripcion": "Un estudio exhaustivo sobre las funciones de Bessel, proporcionando las herramientas matemáticas necesarias para resolver problemas de física e ingeniería que involucran simetría cilíndrica."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152416.jpg",
+            "titulo": "Estadística Matemática con Aplicaciones",
+            "autor": "Mendenhall, Scheaffer y Wackerly",
+            "descripcion": "Texto clásico que vincula la teoría estadística con aplicaciones del mundo real, cubriendo desde probabilidad básica hasta pruebas de hipótesis y regresión lineal."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152211.jpg",
+            "titulo": "Matemáticas Avanzadas para Ingeniería (7ma Edición)",
+            "autor": "Peter V. O'Neil",
+            "descripcion": "Manual completo que aborda ecuaciones diferenciales, análisis complejo y transformada de Laplace, diseñado para fortalecer el razonamiento matemático en estudiantes de ingeniería."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152151.jpg",
+            "titulo": "Control and Chaos",
+            "autor": "Kevin Judd, Alistair Mees y cols.",
+            "descripcion": "Una exploración de la teoría del caos y los sistemas no lineales, enfocándose en cómo se pueden controlar comportamientos aparentemente impredecibles mediante modelos matemáticos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152032.jpg",
+            "titulo": "Introduction to Applied Mathematics",
+            "autor": "Gilbert Strang",
+            "descripcion": "Un enfoque integral sobre las matemáticas aplicadas, destacando el álgebra lineal y las ecuaciones diferenciales como herramientas clave para resolver problemas científicos y de ingeniería."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152135.jpg",
+            "titulo": "Ecuaciones de la Física Matemática",
+            "autor": "S. K. Godunov",
+            "descripcion": "Tratado avanzado de la editorial Mir sobre los métodos matemáticos aplicados a la física, enfocándose en la resolución de ecuaciones en derivadas parciales y modelos físicos complejos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_151237.jpg",
+            "titulo": "Integración Numérica de Integrales Impropias (Tesis)",
+            "autor": "Lucía Angela Navarro Moreno",
+            "descripcion": "Investigación académica que aborda métodos algorítmicos y numéricos para el cálculo preciso de integrales que presentan singularidades o límites de integración infinitos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153057.jpg",
+            "titulo": "Calculus with Analytic Geometry",
+            "autor": "Robert Ellis, Denny Gulick",
+            "descripcion": "Un texto clásico de cálculo que equilibra el rigor teórico con aplicaciones prácticas, cubriendo desde funciones básicas hasta cálculo multivariable y geometría analítica."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153323.jpg",
+            "titulo": "Fundamentación de una implicación fuerte",
+            "autor": "Wilhelm Ackermann",
+            "descripcion": "Monografía sobre lógica matemática que explora las estructuras de las implicaciones lógicas, publicada por el Departamento de Matemáticas de la Facultad de Ciencias, UNAM."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153333.jpg",
+            "titulo": "¿Qué es el análisis no estándar?",
+            "autor": "Alfinio Flores Peñafiel",
+            "descripcion": "Una introducción divulgativa a los conceptos del análisis no estándar y los números hiperreales, facilitando la comprensión de los infinitesimales en las matemáticas modernas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153259.jpg",
+            "titulo": "Algebraic Sheaves (Chapter X)",
+            "autor": "No especificado",
+            "descripcion": "Documento técnico avanzado que aborda la teoría de haces algebraicos sobre curvas de Riemann y funciones holomorfas en geometría algebraica."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153547.jpg",
+            "titulo": "Morfismos: Comunicaciones Estudiantiles",
+            "autor": "Departamento de Matemáticas, Cinvestav",
+            "descripcion": "Publicación académica que recopila trabajos de investigación y artículos especializados realizados por estudiantes de matemáticas del Cinvestav."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153351.jpg",
+            "titulo": "56º Congreso Nacional de la Sociedad Matemática Mexicana",
+            "autor": "Varios Autores (SMM)",
+            "descripcion": "Memoria del congreso nacional celebrado en San Luis Potosí en 2023, que presenta los avances más recientes en diversas áreas de la matemática en México."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150906.jpg",
+            "titulo": "Introducción a la teoría y solución de ecuaciones integrales",
+            "autor": "Benito Chen Charpentier y Cristóbal Vargas Jarillo",
+            "descripcion": "Texto especializado proveniente del V Coloquio del Departamento de Matemáticas del CINVESTAV, enfocado en los métodos fundamentales para resolver ecuaciones donde la función incógnita aparece bajo el signo de integral."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_151038.jpg",
+            "titulo": "Cálculo Integral (Curso Propedéutico)",
+            "autor": "Shirley Bromberg y Teresa Rojano",
+            "descripcion": "Un material didáctico de la Sección de Matemática Educativa (CIEA) diseñado para fortalecer las bases del cálculo integral, abordando desde la antiderivada hasta aplicaciones de la integral definida."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_151026.jpg",
+            "titulo": "Graficación de Funciones (con cálculo)",
+            "autor": "Sección de Matemática Educativa CIEA",
+            "descripcion": "Guía práctica que utiliza herramientas del cálculo diferencial, como derivadas y límites, para realizar representaciones gráficas precisas de diversas funciones matemáticas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_151011.jpg",
+            "titulo": "Geometría (Curso Propedéutico)",
+            "autor": "Silvia Lema y Antonio Rivera",
+            "descripcion": "Manual introductorio que recorre los conceptos fundamentales de la geometría euclidiana y analítica, ideal para la preparación académica de nivel superior en México."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_151000.jpg",
+            "titulo": "Curvatura Total de Nudos",
+            "autor": "Juan Ignacio Varela Plascencia",
+            "descripcion": "Tesis de licenciatura de la UAM Iztapalapa que explora temas avanzados de topología y geometría diferencial, específicamente el estudio de las propiedades métricas de los nudos en el espacio."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_151046.jpg",
+            "titulo": "Sistemas de Ecuaciones Lineales con Aplicaciones",
+            "autor": "Gustavo Castro, Antonio Rivera y J. Manuel Torres",
+            "descripcion": "Este texto conecta el álgebra lineal con problemas reales, utilizando diagramas de circuitos eléctricos y estructuras mecánicas para ilustrar la utilidad de los sistemas lineales."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_151059.jpg",
+            "titulo": "Módulo de Álgebra (Curso Propedéutico)",
+            "autor": "Sección de Matemática Educativa - CINVESTAV",
+            "descripcion": "Compendio educativo enfocado en las estructuras algebraicas básicas, polinomios y simplificación de expresiones, orientado a estudiantes que inician estudios técnicos o científicos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_151226.jpg",
+            "titulo": "Programación Lineal",
+            "autor": "No especificado",
+            "descripcion": "Notas sobre optimización matemática para maximizar o minimizar funciones lineales sujetas a restricciones, un tema clave en investigación de operaciones y economía."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260130_134002.jpg",
+            "titulo": "Estadística en los negocios: ¿por qué y cuándo?",
+            "autor": "Larry E. Richards y Jerry J. LaCava",
+            "descripcion": "Una obra clásica que introduce a los estudiantes de administración en el análisis de datos, toma de decisiones bajo incertidumbre y el uso de modelos estadísticos en el ámbito empresarial."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150750.jpg",
+            "titulo": "Introducción analítica a las geometrías",
+            "autor": "Javier Bracho",
+            "descripcion": "Una obra fundamental que explora la geometría desde una perspectiva moderna y analítica, utilizando herramientas de álgebra lineal para unificar conceptos geométricos clásicos y no euclidianos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150756.jpg",
+            "titulo": "Differential Geometry (Schaum's Outlines)",
+            "autor": "Martin Lipschutz",
+            "descripcion": "Un recurso clásico de la serie Schaum que ofrece una introducción clara y directa a la geometría diferencial de curvas y superficies, repleto de problemas resueltos y ejercicios teóricos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150822.jpg",
+            "titulo": "Introducción a la geometría diferencial",
+            "autor": "Dr. Elias Micha",
+            "descripcion": "Notas especializadas del CINVESTAV que abordan la geometría diferencial con un enfoque avanzado, centradas en el estudio de variedades, espacios tangentes y formas diferenciales."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150807.jpg",
+            "titulo": "Estrategias para resolver ejercicios de Geometría Analítica",
+            "autor": "N. Jaramillo Arce, S. Pardo Guerra, A. I. Ramírez Galarza",
+            "descripcion": "Cuaderno de trabajo de la Facultad de Ciencias de la UNAM que proporciona metodologías prácticas y pasos lógicos para abordar problemas de geometría analítica plana y sólida."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150801.jpg",
+            "titulo": "La llave del éxito en geometría",
+            "autor": "E. Buendía C.",
+            "descripcion": "Texto de Editorial Libudi enfocado en la enseñanza pedagógica de la geometría, diseñado para que el estudiante domine los teoremas y construcciones fundamentales mediante la práctica constante."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150852.jpg",
+            "titulo": "Introducción a las ecuaciones diferenciales ordinarias",
+            "autor": "Ma. Merced Arriaga, Elba L. de la Cruz, Miguel Á. Olmos",
+            "descripcion": "Libro de texto que cubre los métodos analíticos para resolver EDOS de primer y segundo orden, incluyendo aplicaciones físicas y el estudio de sistemas de ecuaciones lineales."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150900.jpg",
+            "titulo": "Problemas de ecuaciones diferenciales ordinarias",
+            "autor": "A. Kiseliov, M. Krasnov, G. Makarenko",
+            "descripcion": "Famoso solucionario de la editorial MIR Moscú, reconocido mundialmente por su rigor y la amplia variedad de problemas complejos que ayudan a dominar el análisis matemático."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150829.jpg",
+            "titulo": "Numerical Analysis (Theory and Problems)",
+            "autor": "Francis Scheid",
+            "descripcion": "Compendio de la serie Schaum que cubre algoritmos numéricos, interpolación, integración numérica y soluciones aproximadas para problemas que no pueden resolverse por métodos analíticos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150839.jpg",
+            "titulo": "Métodos y esquemas numéricos: un análisis computacional",
+            "autor": "Yuri Skiba",
+            "descripcion": "Publicación de la UNAM que profundiza en la estabilidad y convergencia de esquemas numéricos aplicados a la modelación computacional en ciencias e ingeniería."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_140139.jpg",
+            "titulo": "A Second Course in Calculus",
+            "autor": "Serge Lang",
+            "descripcion": "Un texto avanzado de la serie World Student de Addison-Wesley que profundiza en el cálculo de varias variables y el análisis matemático con el rigor característico de Lang."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_140252.jpg",
+            "titulo": "Cálculo Infinitesimal y Geometría Analítica",
+            "autor": "George B. Thomas, Jr.",
+            "descripcion": "Versión en español de un pilar de la educación matemática del MIT. Es fundamental para comprender la relación entre el análisis matemático y la geometría en el plano y el espacio."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135900.jpg",
+            "titulo": "Teoría de Galois",
+            "autor": "Felipe Zaldívar",
+            "descripcion": "Un texto especializado en álgebra abstracta que explora la conexión entre la teoría de cuerpos y la teoría de grupos, permitiendo entender la resolución de ecuaciones algebraicas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135916.jpg",
+            "titulo": "Differential Topology",
+            "autor": "Morris W. Hirsch",
+            "descripcion": "Un clásico de la editorial Springer-Verlag centrado en las propiedades de las variedades diferenciables y las aplicaciones suaves, esencial para el estudio de la topología moderna."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135731.jpg",
+            "titulo": "Reunión sobre Teoría de Homotopía",
+            "autor": "Donald Davis (Editor)",
+            "descripcion": "Notas de la serie de matemáticas y simposia de la Sociedad Matemática Mexicana (1974), que recopilan ponencias sobre topología algebraica y espacios de homotopía."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135752.jpg",
+            "titulo": "Singular Points of Smooth Mappings",
+            "autor": "C. G. Gibson",
+            "descripcion": "Obra técnica de la Universidad de Liverpool que investiga las singularidades en mapeos diferenciables, un tema clave tanto en geometría pura como en teoría de catástrofes."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135812.jpg",
+            "titulo": "Secciones de haces sobre el proyectivo real",
+            "autor": "Luis Astey Quintanilla",
+            "descripcion": "Tesis doctoral del CINVESTAV dirigida por Samuel Gitler (1978), que aborda problemas complejos de geometría algebraica y topología sobre espacios proyectivos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135836.jpg",
+            "titulo": "Sheaves on a Locale",
+            "autor": "No especificado",
+            "descripcion": "Investigación sobre la noción de haces definidos localmente en espacios topológicos, explorando la estructura de los conjuntos con igualdad y valores de verdad intermedios."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135845.jpg",
+            "titulo": "The point-free approach to sheafification",
+            "autor": "Harold Simmons",
+            "descripcion": "Notas de un curso especializado de la Universidad de Manchester que discute la teoría de pre-haces y el proceso de 'sheafification' desde una perspectiva de lógica sin puntos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135607.jpg",
+            "titulo": "Teoría de las Funciones Analíticas (Tomo I)",
+            "autor": "A. Markushevich",
+            "descripcion": "Obra clásica de la editorial MIR Moscú que ofrece un tratamiento profundo y riguroso sobre las funciones de variable compleja y sus propiedades analíticas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135558.jpg",
+            "titulo": "Problems and Theorems in Analysis",
+            "autor": "G. Pólya y G. Szegö",
+            "descripcion": "Un tesoro de la literatura matemática diseñado para desarrollar la intuición mediante problemas desafiantes en análisis, series y teoría de funciones."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135632.jpg",
+            "titulo": "Introducción al Análisis",
+            "autor": "Luis Moreno Armella",
+            "descripcion": "Material didáctico de la UAM Iztapalapa que presenta de manera accesible los conceptos de límites, continuidad y la formalización del cálculo."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135714.jpg",
+            "titulo": "Analiza Matematica",
+            "autor": "O. Stănăşilă",
+            "descripcion": "Tratado de análisis matemático de la escuela rumana (1981), reconocido por su enfoque estructurado en la teoría de conjuntos y funciones reales."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135519.jpg",
+            "titulo": "Análisis Armónico (Notas)",
+            "autor": "No especificado",
+            "descripcion": "Cuaderno de notas enfocado en las series y transformadas de Fourier, clave para entender la descomposición de señales y funciones en componentes sinusoidales."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135534.jpg",
+            "titulo": "Cálculo-Análisis: Una Transición (Vol. I)",
+            "autor": "Luis Moreno A. y Guillermina Waldegg",
+            "descripcion": "Publicación del CINVESTAV diseñada para cerrar la brecha entre el cálculo operativo de bachillerato y el análisis matemático riguroso de la universidad."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135708.jpg",
+            "titulo": "Fundamentals of College Algebra",
+            "autor": "Swokowski y Cole",
+            "descripcion": "Novena edición de un texto pilar en la formación algebraica, conocido por su claridad en la resolución de ecuaciones, desigualdades y funciones polinomiales."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135724.jpg",
+            "titulo": "Álgebra y Trigonometría con Geometría Analítica",
+            "autor": "Swokowski y Cole",
+            "descripcion": "Décima edición que integra de manera magistral el estudio de las funciones trigonométricas con los sistemas de coordenadas y la geometría analítica plana."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135655.jpg",
+            "titulo": "Álgebra Elemental",
+            "autor": "G. Fuller",
+            "descripcion": "Texto de la editorial CECSA orientado a asentar las bases del lenguaje algebraico, operaciones fundamentales y factorización para estudiantes de ciencias."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153553.jpg",
+            "titulo": "Álgebra",
+            "autor": "Aurelio Baldor",
+            "descripcion": "El texto de matemáticas más emblemático en lengua española. Ofrece una metodología paso a paso para el dominio del álgebra elemental, famoso por sus extensos ejercicios y la icónica portada de Al-Juarismi."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153600.jpg",
+            "titulo": "Cálculo Avanzado: Introducción al Análisis",
+            "autor": "SEP - CINVESTAV",
+            "descripcion": "Parte del Programa Nacional de Actualización de Profesores, este texto profundiza en los fundamentos del análisis matemático para el nivel medio superior en México."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153606.jpg",
+            "titulo": "Espacios Vectoriales",
+            "autor": "Antonio Rivera",
+            "descripcion": "Un estudio detallado sobre las estructuras de álgebra lineal, centrado en la definición, propiedades y transformaciones de los espacios vectoriales."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153614.jpg",
+            "titulo": "Introduction to Smooth Manifolds",
+            "autor": "John M. Lee",
+            "descripcion": "Un estándar en el nivel de posgrado que introduce la geometría diferencial y las variedades suaves, proporcionando las herramientas necesarias para estudiar topología y geometría moderna."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153933.jpg",
+            "titulo": "Introduction to Topological Manifolds",
+            "autor": "John M. Lee",
+            "descripcion": "Texto introductorio que cubre conceptos fundamentales de topología general y topología algebraica, diseñados como preparación para el estudio de variedades geométricas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153627.jpg",
+            "titulo": "Antología de Matemáticas I",
+            "autor": "CETI (Centro de Enseñanza Técnica Industrial)",
+            "descripcion": "Recopilación de temas esenciales de matemáticas básicas y trigonometría, utilizada institucionalmente para la formación técnica profesional en Guadalajara."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153955.jpg",
+            "titulo": "Conjuntos y Números",
+            "autor": "Universidad de Guadalajara",
+            "descripcion": "Material de estudio enfocado en la teoría de conjuntos y los sistemas numéricos, fundamental para los primeros semestres de carreras científicas y técnicas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135341.jpg",
+            "titulo": "Matemáticas Superiores en Ejercicios y Problemas (2da Parte)",
+            "autor": "P.E. Dankó, A.G. Popov, T.Y. Kozhévnikova",
+            "descripcion": "Un clásico de la Editorial Mir que ofrece una vasta colección de problemas resueltos y ejercicios prácticos sobre cálculo integral, ecuaciones diferenciales y geometría analítica."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135353.jpg",
+            "titulo": "Series de Fourier y Problemas de Contorno",
+            "autor": "Ruel V. Churchill",
+            "descripcion": "Texto fundamental para entender la resolución de ecuaciones diferenciales en derivadas parciales y la aplicación de series de Fourier en problemas de física e ingeniería."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135401.jpg",
+            "titulo": "Algebrã",
+            "autor": "G.H. Galpurã",
+            "descripcion": "Un tratado profundo sobre estructuras algebraicas y álgebra moderna, diseñado para cursos avanzados de matemáticas puras."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135417.jpg",
+            "titulo": "Introducción a la Teoría de las Funciones Algebraicas",
+            "autor": "Gabriel Daniel Villa Salvador",
+            "descripcion": "Una obra especializada en geometría algebraica y teoría de números, explorando las propiedades de los cuerpos de funciones y superficies de Riemann."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135429.jpg",
+            "titulo": "Álgebra Superior (Serie Schaum)",
+            "autor": "Murray R. Spiegel, Robert E. Moyer",
+            "descripcion": "Guía práctica que abarca desde los fundamentos hasta temas complejos de álgebra, conocida por sus casi 2,000 problemas resueltos que facilitan el autoaprendizaje."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135436.jpg",
+            "titulo": "Cálculo Integral Vectorial",
+            "autor": "René Benítez",
+            "descripcion": "Enfoque detallado en integrales múltiples, de línea y de superficie, esencial para estudiantes de ciencias e ingeniería que requieren dominar el cálculo en varias variables."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135443.jpg",
+            "titulo": "Variable Compleja",
+            "autor": "Dr. Daniel M. Gallo",
+            "descripcion": "Notas de clase del CINVESTAV que introducen al estudiante en el análisis de funciones de variable compleja y sus aplicaciones en física teórica."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135451.jpg",
+            "titulo": "Introducción al Análisis Armónico Clásico",
+            "autor": "Guillermo Grabinsky S.",
+            "descripcion": "Notas de clase de la UNAM que exploran las series de Fourier y la transformada de Fourier desde una perspectiva de análisis matemático riguroso."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135508.jpg",
+            "titulo": "Problems and Theorems in Analysis (Vol. II)",
+            "autor": "G. Pólya, G. Szegö",
+            "descripcion": "Un tesoro de la literatura matemática que enseña a pensar mediante problemas de teoría de funciones, determinantes y teoría de números."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_134958_1.jpg",
+            "titulo": "Cálculo Infinitesimal y Geometría Analítica",
+            "autor": "George B. Thomas",
+            "descripcion": "Un pilar de la enseñanza del cálculo que combina el rigor matemático con aplicaciones prácticas, introduciendo conceptos de derivadas e integrales junto con el estudio de figuras geométricas en el plano y el espacio."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135046_1.jpg",
+            "titulo": "Fundamentos de Matemáticas",
+            "autor": "Bush / Young",
+            "descripcion": "Texto diseñado para establecer una base sólida en conceptos lógicos, sistemas numéricos y estructuras algebraicas básicas, ideal para la transición al nivel universitario."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135054_1.jpg",
+            "titulo": "Calculus with Analytic Geometry",
+            "autor": "Marvin J. Forray",
+            "descripcion": "Una obra clásica que integra el cálculo diferencial e integral con la geometría analítica, destacando por su claridad expositiva y gran variedad de problemas resueltos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135127_1.jpg",
+            "titulo": "Calculus: Instructor's Resource Guide",
+            "autor": "Swokowski",
+            "descripcion": "Guía complementaria para el famoso texto de Swokowski, que incluye el uso del Mathematics Plotting Package (MPP) para la visualización de funciones y conceptos de cálculo."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135142_1.jpg",
+            "titulo": "Geometrie",
+            "autor": "Gh. Galbură / F. Radó",
+            "descripcion": "Tratado de geometría que aborda desde los fundamentos euclidianos hasta conceptos de geometría moderna, con un enfoque estructural y deductivo."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135213_1.jpg",
+            "titulo": "Calculus: Complete Solutions Guide (Vol. II)",
+            "autor": "Larson / Hostetler / Edwards",
+            "descripcion": "Manual de soluciones detalladas para el curso de cálculo avanzado, cubriendo integrales múltiples, cálculo vectorial y ecuaciones diferenciales, esencial para el dominio técnico del área."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135222_1.jpg",
+            "titulo": "Calculus using Hewlett-Packard Graphing Calculators",
+            "autor": "Edwards / Penney",
+            "descripcion": "Guía especializada que enseña a utilizar las calculadoras gráficas HP como herramienta tecnológica para explorar y resolver problemas complejos de cálculo y geometría analítica."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135256_1.jpg",
+            "titulo": "Sequences, Combinations, Limits",
+            "autor": "S.I. Gelfand et al.",
+            "descripcion": "Parte de la famosa serie de la \"Library of School Mathematics\", este libro ofrece una introducción profunda y elegante a la matemática discreta y el análisis básico desde la escuela soviética."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135334_1.jpg",
+            "titulo": "A First Course in Calculus",
+            "autor": "Serge Lang",
+            "descripcion": "Escrito por uno de los matemáticos más prolíficos del siglo XX, este libro destaca por su enfoque directo y riguroso, ideal para estudiantes que buscan una comprensión teórica profunda del cálculo."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_134147_1.jpg",
+            "titulo": "Métodos Diagramáticos en Teoría de Representaciones",
+            "autor": "C. Cibils, F. Larrión, L. Salmerón",
+            "descripcion": "Una monografía especializada del Instituto de Matemáticas de la UNAM que explora el uso de diagramas y carcases para estudiar representaciones de álgebras de dimensión finita."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_134158_1.jpg",
+            "titulo": "Localization in Non Commutative Rings",
+            "autor": "Bruno J. Mueller",
+            "descripcion": "Un texto técnico sobre álgebra abstracta que aborda los métodos de localización aplicados a anillos no conmutativos, fundamental para la investigación en teoría de anillos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_134321_1.jpg",
+            "titulo": "Integrales de Medida Positiva",
+            "autor": "Gonzalo Zubieta Russi",
+            "descripcion": "Obra dedicada al análisis real y la teoría de la medida, enfocada en la construcción y propiedades de la integral de Lebesgue y medidas abstractas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_134331_1.jpg",
+            "titulo": "Grupos Profinitos, Grupos Libres y Productos Libres",
+            "autor": "Luis Ribes",
+            "descripcion": "Estudio detallado sobre la estructura de grupos profinitos y sus conexiones con el álgebra moderna y la topología, parte de la serie de monografías de la UNAM."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_134342_1.jpg",
+            "titulo": "Abelian Integrals",
+            "autor": "George Kempf",
+            "descripcion": "Exploración matemática sobre las integrales abelianas y su relación con las curvas algebraicas y las variedades de Jacobi."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_134349_1.jpg",
+            "titulo": "On Selfinjective Algebras of Finite Representation Type",
+            "autor": "Josef Waschbüsch",
+            "descripcion": "Investigación avanzada sobre la clasificación y propiedades de álgebras autoinyectivas que poseen un número finito de representaciones indecomponibles."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_134918_1.jpg",
+            "titulo": "A First Course in Sobolev Spaces",
+            "autor": "No identificado",
+            "descripcion": "Introducción rigurosa a los espacios de Sobolev, herramientas esenciales para el estudio de ecuaciones diferenciales parciales y análisis funcional."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_134830_1.jpg",
+            "titulo": "A Walk Through Combinatorics",
+            "autor": "Miklós Bóna",
+            "descripcion": "Un recorrido comprensible por la enumeración, teoría de grafos y algoritmos combinatorios, elogiado por su estilo narrativo y ejercicios desafiantes."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_154012.jpg",
+            "titulo": "Cálculo diferencial de varias variables",
+            "autor": "Javier Páez Cárdenas",
+            "descripcion": "Un texto fundamental de la Facultad de Ciencias de la UNAM que aborda con rigor el estudio de funciones de $\\mathbb{R}^n$ a $\\mathbb{R}^m$, diferenciabilidad y teoremas de mapeo."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133335_1.jpg",
+            "titulo": "Anales del Instituto de Matemáticas Vol. 32",
+            "autor": "Varios (UNAM)",
+            "descripcion": "Volumen de 1992 que recopila investigaciones originales de la comunidad matemática mexicana, abarcando desde análisis funcional hasta topología algebraica."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132849_1.jpg",
+            "titulo": "Problemas de las Matemáticas Superiores II",
+            "autor": "Varios",
+            "descripcion": "Manual de ejercicios avanzados que cubre cálculo multivariable, ecuaciones diferenciales y series, diseñado para fortalecer la destreza técnica en estudiantes de ciencias exactas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133316_1.jpg",
+            "titulo": "Boletín de la Sociedad Matemática Mexicana Vol. 30",
+            "autor": "SMM",
+            "descripcion": "Publicación de 1985 que incluye estudios sobre la fórmula de Riemann-Hurwitz y políticas adaptativas en programación dinámica descontada."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133323_1.jpg",
+            "titulo": "Boletín de la Sociedad Matemática Mexicana Vol. 29",
+            "autor": "SMM",
+            "descripcion": "Edición de 1984 con artículos destacados sobre modelos infinitesimales para el cálculo y medidas básicas en espacios de Banach y Hilbert."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132857_1.jpg",
+            "titulo": "Matemática finita con aplicaciones a las ciencias administrativas",
+            "autor": "Louis O. Kattsoff y Albert J. Simone",
+            "descripcion": "Un texto fundamental que introduce conceptos de álgebra lineal, programación lineal y probabilidad aplicados a la toma de decisiones empresariales."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132917_1.jpg",
+            "titulo": "Gauss: Una revolución en teoría de números",
+            "autor": "Colección Genios de las Matemáticas",
+            "descripcion": "Una biografía y análisis de la obra de Carl Friedrich Gauss, explorando sus contribuciones al álgebra, la astronomía y el magnetismo."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132955_1.jpg",
+            "titulo": "Taller de Geometría Diferencial sobre Espacios de Geometría",
+            "autor": "L. del Riego y C.T.J. Dodson (Eds.)",
+            "descripcion": "Memorias de investigación que recopilan ponencias especializadas sobre estructuras geométricas y topología presentadas en Guanajuato."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133003_1.jpg",
+            "titulo": "Memorias de la Sociedad Matemática Mexicana (Comunicaciones 37)",
+            "autor": "M. Aguilar y L. Hernández Lamoneda (Eds.)",
+            "descripcion": "Publicación que reúne trabajos de investigación y avances académicos dentro de la comunidad matemática de México durante el año 2007."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132612_1.jpg",
+            "titulo": "La comprensión matemática",
+            "autor": "Carmen Martínez Adame (Coordinadora)",
+            "descripcion": "Una recopilación de ensayos que analizan los procesos cognitivos y didácticos necesarios para asimilar conceptos matemáticos complejos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132627_1.jpg",
+            "titulo": "Matemáticas Discreta y Combinatoria",
+            "autor": "Ralph P. Grimaldi",
+            "descripcion": "Un texto fundamental para las ciencias de la computación que cubre temas de lógica, teoría de grafos y algoritmos con un enfoque aplicado."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132634_1.jpg",
+            "titulo": "Miscelánea Matemática Número 18",
+            "autor": "Sociedad Matemática Mexicana",
+            "descripcion": "Publicación periódica que incluye artículos de divulgación, problemas y noticias sobre el quehacer matemático en México."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132641_1.jpg",
+            "titulo": "Análisis de Regresión con Aplicaciones",
+            "autor": "Jorge García Peña",
+            "descripcion": "Estudio detallado sobre modelos estadísticos de regresión, ideal para investigadores que buscan modelar relaciones entre variables."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132647_1.jpg",
+            "titulo": "Cálculo de Varias Variables con Álgebra Lineal",
+            "autor": "Philip C. Curtis, Jr.",
+            "descripcion": "Una obra que integra el cálculo multivariable con las estructuras del álgebra lineal para una comprensión unificada del análisis matemático."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132655_1.jpg",
+            "titulo": "Problemas para la 17a Olimpiada Mexicana de Matemáticas",
+            "autor": "Olimpiada Mexicana de Matemáticas",
+            "descripcion": "Cuaderno de problemas introductorios diseñados para entrenar el pensamiento lógico y creativo en jóvenes competidores."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132834_1.jpg",
+            "titulo": "Diccionario Enciclopédico de las Matemáticas",
+            "autor": "No especificado",
+            "descripcion": "Una obra de consulta exhaustiva que define términos, teoremas y conceptos clave de todas las ramas de la matemática."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132018_1.jpg",
+            "titulo": "Curvas Maravillosas / Números Complejos / Funciones Maravillosas",
+            "autor": "A. I. Markushévich",
+            "descripcion": "Parte de la célebre serie \"Lecciones populares de matemáticas\" de la Editorial MIR, este volumen explora con rigor y claridad conceptos fundamentales del análisis y la geometría."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132121_1.jpg",
+            "titulo": "Departamento de Matemáticas (Memorias)",
+            "autor": "Centro de Investigación y de Estudios Avanzados (CINVESTAV)",
+            "descripcion": "Documento histórico que recopila las actividades e investigaciones realizadas en el CINVESTAV de México durante el año 1985."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132131_1.jpg",
+            "titulo": "Matemática 12° grado (Parte 2)",
+            "autor": "No especificado",
+            "descripcion": "Libro de texto enfocado en el currículo de bachillerato superior, tratando temas avanzados de geometría sólida y cálculo integral."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131510_1.jpg",
+            "titulo": "Tensor Analysis on Manifolds",
+            "autor": "Richard L. Bishop and Samuel I. Goldberg",
+            "descripcion": "Un texto clásico de la geometría diferencial que introduce el análisis de tensores y sus aplicaciones en variedades diferenciables con un enfoque moderno."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131516_1.jpg",
+            "titulo": "Variedades Diferenciables: un enfoque debido a O. A. Biberstein",
+            "autor": "Guillermo Morales Luna",
+            "descripcion": "Volumen I centrado en elementos de álgebra exterior, proporcionando las bases algebraicas necesarias para el estudio de la geometría diferencial."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131614_1.jpg",
+            "titulo": "Problemas y Ejercicios de Análisis Matemático",
+            "autor": "B. Demidovich",
+            "descripcion": "La \"biblia\" de ejercicios de cálculo para estudiantes de ciencias e ingeniería, conocida por su gran variedad y profundidad en problemas de límites, derivadas e integrales."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131926_1.jpg",
+            "titulo": "Ecuaciones Integrales",
+            "autor": "M. Krasnov, A. Kiselio v, G. Makarenko",
+            "descripcion": "Un texto fundamental de la escuela soviética que expone los métodos de resolución de ecuaciones de Fredholm y Volterra con aplicaciones físicas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131101_1.jpg",
+            "titulo": "Linear Algebra",
+            "autor": "Kenneth Hoffman / Ray Kunze",
+            "descripcion": "Uno de los textos más rigurosos y respetados en el mundo académico para el estudio profundo de los espacios vectoriales y transformaciones lineales."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131202_1.jpg",
+            "titulo": "Determinants and Matrices",
+            "autor": "A. C. Aitken",
+            "descripcion": "Un manual clásico que explora las propiedades fundamentales de las matrices y el cálculo de determinantes con un enfoque analítico claro."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131212_1.jpg",
+            "titulo": "The Elements of Non-Euclidean Geometry (Tomo I)",
+            "autor": "D. M. Y. Sommerville",
+            "descripcion": "Obra fundamental que introduce al lector en las geometrías hiperbólica y elíptica, rompiendo con los postulados tradicionales de Euclides."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131221_1.jpg",
+            "titulo": "The Elements of Non-Euclidean Geometry (Tomo II)",
+            "autor": "D. M. Y. Sommerville",
+            "descripcion": "Continuación del estudio avanzado sobre geometrías no euclidianas, profundizando en modelos matemáticos de curvatura constante."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131239_1.jpg",
+            "titulo": "Algebra Lineal",
+            "autor": "Serge Lang",
+            "descripcion": "Un libro de texto clásico, conocido por su enfoque pedagógico y directo hacia las estructuras algebraicas modernas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131251_1.jpg",
+            "titulo": "Geometría Analítica",
+            "autor": "Charles H. Lehmann",
+            "descripcion": "El texto estándar para el estudio de cónicas, coordenadas y la relación entre el álgebra y la geometría en el plano."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131408_1.jpg",
+            "titulo": "Matemáticas discretas (Schaum)",
+            "autor": "Seymour Lipschutz / Marc Lipson",
+            "descripcion": "Guía de estudio con cientos de problemas resueltos que cubren lógica, teoría de conjuntos y algoritmos, ideal para autoaprendizaje."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131420_1.jpg",
+            "titulo": "Matemáticas discretas con aplicaciones",
+            "autor": "Susanna S. Epp",
+            "descripcion": "Enfoque centrado en el pensamiento lógico y la resolución de problemas, conectando la teoría con aplicaciones reales en computación."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131229_1.jpg",
+            "titulo": "Problemas Selectos de PreCálculo",
+            "autor": "Rafael Pantoja Rangel (Coordinador)",
+            "descripcion": "Una selección de ejercicios diseñados para fortalecer las bases algebraicas y trigonométricas antes de iniciar el cálculo diferencial."
+        }
+    ],
+    "fisica": [
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152355.jpg",
+            "titulo": "Fundamentos de Física (Volumen 1)",
+            "autor": "Halliday, Resnick y Walker",
+            "descripcion": "Un pilar en la enseñanza de la física universitaria, cubriendo mecánica clásica, termodinámica y ondas con un fuerte enfoque en la resolución de problemas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152402.jpg",
+            "titulo": "Fundamentos de Física (Volumen 2)",
+            "autor": "Halliday, Resnick y Walker",
+            "descripcion": "Trata los temas de electromagnetismo, óptica y una introducción a la física moderna, manteniendo el rigor y la claridad pedagógica de la serie."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152250.jpg",
+            "titulo": "Física (Volumen 2)",
+            "autor": "Resnick, Halliday y Krane",
+            "descripcion": "Referencia estándar para el estudio de electromagnetismo y óptica, conocida por su profundidad conceptual y su rigor en el desarrollo de leyes físicas fundamentales."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152313.jpg",
+            "titulo": "Electricidad y Magnetismo para Estudiantes de Ciencias e Ingeniería",
+            "autor": "Luis L. Cantú",
+            "descripcion": "Un texto enfocado en explicar de manera clara los fenómenos eléctricos y magnéticos, ideal para cimentar las bases de la física clásica en carreras técnicas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152327.jpg",
+            "titulo": "Problemas de Física",
+            "autor": "S. Kósel",
+            "descripcion": "Famosa recopilación de problemas de la escuela rusa (Editorial Mir), diseñada para desarrollar un pensamiento analítico agudo mediante retos de alta complejidad física."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152542.jpg",
+            "titulo": "Mecánica de Fluidos",
+            "autor": "Frank M. White",
+            "descripcion": "Tratado esencial que estudia el comportamiento de líquidos y gases, cubriendo desde estática de fluidos hasta flujo viscoso y dinámica computacional."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152118.jpg",
+            "titulo": "Física para estudiantes de ciencias e ingeniería (Tomo II)",
+            "autor": "Frederick Bueche",
+            "descripcion": "Texto diseñado para cursos universitarios de física general, con un enfoque detallado en electromagnetismo, óptica y termodinámica aplicada."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152130.jpg",
+            "titulo": "Fundamental University Physics I: Mechanics",
+            "autor": "Marcelo Alonso y Edward J. Finn",
+            "descripcion": "Obra reconocida por su rigor conceptual en la mecánica clásica, proporcionando una base sólida para el entendimiento de las leyes del movimiento, la energía y la gravitación."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152143.jpg",
+            "titulo": "Problemas y ejercicios de física",
+            "autor": "R. Gladkova",
+            "descripcion": "Compendio clásico de ejercicios de la escuela soviética, ideal para desarrollar habilidades de resolución de problemas teóricos y experimentales con un alto nivel de exigencia."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_151333.jpg",
+            "titulo": "Formulación de teorías de gravitación con acoplamiento no-mínimo compatibles con la geometría de fondo",
+            "autor": "Cynthia Guadalupe De Loza Aguilar",
+            "descripcion": "Tesis avanzada de física-matemática que propone modelos de gravitación dentro de marcos geométricos específicos para estudiar la interacción de campos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_151319.jpg",
+            "titulo": "Inflación tipo Higgs desde una teoría escalar-tensorial dilatónica de la gravedad",
+            "autor": "José Carlos Zamarripa Rodríguez",
+            "descripcion": "Estudio de cosmología teórica que analiza los mecanismos de inflación del universo temprano basándose en el campo de Higgs y teorías de gravedad modificada."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135738.jpg",
+            "titulo": "Mecánica Analítica",
+            "autor": "Enrique Yépez Mulia y Miztli Y. Yépez Martínez",
+            "descripcion": "Un texto de la serie \"Temas de Física\" (UNAM) que desarrolla la formulación lagrangiana y hamiltoniana de la mecánica, vinculando el cálculo variacional con el movimiento físico."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_135408.jpg",
+            "titulo": "Física con aplicaciones",
+            "autor": "Jerry D. Wilson",
+            "descripcion": "Libro de texto introductorio que presenta los conceptos fundamentales de la física aplicados a situaciones del mundo real, ideal para cursos generales universitarios."
+        }
+    ],
+    "ingenieria": [
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152203.jpg",
+            "titulo": "Ingeniería de Costas",
+            "autor": "Armando Frías V. y Gonzalo Moreno C.",
+            "descripcion": "Obra especializada en el diseño y protección de estructuras portuarias, analizando la dinámica del oleaje y su impacto en la infraestructura civil."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152341.jpg",
+            "titulo": "Lecciones de Astronomía",
+            "autor": "Agustín de la Rosa",
+            "descripcion": "Histórico primer tratado de astronomía publicado en México, que ofrece una visión clásica del cosmos y los movimientos celestes desde una perspectiva académica pionera."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152157.jpg",
+            "titulo": "Matemáticas Aplicadas a la Ecología",
+            "autor": "Wieslaw Szlenk",
+            "descripcion": "Analiza cómo utilizar modelos matemáticos para entender el crecimiento de poblaciones, la interacción entre especies y la sostenibilidad de los ecosistemas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152011.jpg",
+            "titulo": "Ingeniería de Control Moderna",
+            "autor": "Katsuhiko Ogata",
+            "descripcion": "Texto clásico que equilibra la teoría y la práctica, cubriendo métodos de respuesta en frecuencia y variables de estado para el análisis y diseño de sistemas de control."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152052.jpg",
+            "titulo": "Análisis introductorio de circuitos",
+            "autor": "Robert L. Boylestad",
+            "descripcion": "Manual introductorio que explica de forma clara los principios básicos de la electricidad, desde la ley de Ohm hasta el análisis de redes complejas en corriente alterna y directa."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152111.jpg",
+            "titulo": "Modelación Matemática de la Circulación del Mar",
+            "autor": "Varios autores (Texto Técnico)",
+            "descripcion": "Obra técnica especializada que detalla las ecuaciones de la hidrodinámica aplicadas al estudio de corrientes marinas, viscosidad y parámetros adimensionales."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152018.jpg",
+            "titulo": "Introducción a la teoría y sistemas de comunicación",
+            "autor": "B. P. Lathi",
+            "descripcion": "Texto clásico de ingeniería eléctrica que explica el procesamiento de señales, la modulación y los fundamentos de la transmisión de información."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153041.jpg",
+            "titulo": "Probability, Random Variables, and Random Signal Principles",
+            "autor": "Peyton Z. Peebles, Jr.",
+            "descripcion": "Un recurso fundamental para estudiantes de ingeniería que explica cómo aplicar la teoría de probabilidad y procesos aleatorios al análisis de señales y sistemas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153539.jpg",
+            "titulo": "Transformadas de Laplace para Ingenieros en Electrónica",
+            "autor": "James G. Holbrook",
+            "descripcion": "Guía práctica enfocada en el uso de la transformada de Laplace para resolver ecuaciones diferenciales en el diseño y análisis de circuitos electrónicos complejos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153048.jpg",
+            "titulo": "McGraw-Hill Electrical and Electronic Engineering Series",
+            "autor": "Varios Autores",
+            "descripcion": "Parte de una serie de textos técnicos de prestigio dedicados a la formación profesional en ingeniería eléctrica y electrónica de alta precisión."
+        }
+    ],
+    "filosofia": [
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153343.jpg",
+            "titulo": "Notas para otra filosofía de las ciencias",
+            "autor": "Santiago Ramirez",
+            "descripcion": "Ensayo crítico sobre el pensamiento científico y su fundamentación filosófica, publicado como parte de las investigaciones del departamento de matemáticas de la UNAM."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150811.jpg",
+            "titulo": "Segmentos: Revista de Filosofía (Vol. 1)",
+            "autor": "Universidad de Guadalajara (CUCSH)",
+            "descripcion": "Primer volumen de la revista académica de filosofía de la UDG, que compila ensayos y discusiones sobre ética, estética y epistemología en el contexto contemporáneo."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150723.jpg",
+            "titulo": "Geometría Analítica",
+            "autor": "Joseph H. Kindle",
+            "descripcion": "Un clásico de la serie Schaum que cubre de manera exhaustiva el estudio de figuras geométricas mediante sistemas de coordenadas y métodos algebraicos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150739.jpg",
+            "titulo": "Geometría Descriptiva",
+            "autor": "Minor C. Hawk",
+            "descripcion": "Texto técnico de la serie Schaum con 175 problemas resueltos, enfocado en la representación de objetos tridimensionales en un plano bidimensional, esencial para ingeniería."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150715.jpg",
+            "titulo": "Coordenadas no Espaço",
+            "autor": "Elon Lages Lima",
+            "descripcion": "Obra del renombrado matemático brasileño que explora la geometría analítica tridimensional con un enfoque riguroso y didáctico, parte de la colección del Profesor de Matemática."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150603.jpg",
+            "titulo": "Differential Geometry Vol. 2",
+            "autor": "Michael Spivak",
+            "descripcion": "Segundo volumen de la enciclopédica \"A Comprehensive Introduction to Differential Geometry\", ampliamente considerada una de las mejores referencias en el campo de las variedades y formas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150731.jpg",
+            "titulo": "Fundamentación de la Geometría: de Euclides a Hilbert",
+            "autor": "Cinvestav - Sección de Matemática Educativa",
+            "descripcion": "Investigación histórico-crítica que analiza la evolución de los axiomas geométricos desde la antigüedad clásica hasta la formalización moderna del siglo XX."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150647.jpg",
+            "titulo": "Linear Algebra",
+            "autor": "Georgi E. Shilov",
+            "descripcion": "Un texto de nivel avanzado que ofrece una exposición clara y profunda sobre espacios vectoriales, transformaciones lineales y formas canónicas, traducido del ruso por Richard Silverman."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150700.jpg",
+            "titulo": "Álgebra y Geometría Lineal",
+            "autor": "Andrés Raya, Alfonso Rider y Rafael Rubio",
+            "descripcion": "Manual académico que integra el estudio del álgebra abstracta con la geometría lineal, ideal para cursos de primer año de ciencias exactas e ingeniería."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150633.jpg",
+            "titulo": "Calculus with Applications",
+            "autor": "Karl J. Smith",
+            "descripcion": "Enfoque práctico del cálculo infinitesimal aplicado a la vida real y a las ciencias sociales, diseñado para que el estudiante comprenda la utilidad de la derivada y la integral."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150538.jpg",
+            "titulo": "Obra Matemática",
+            "autor": "José Adem",
+            "descripcion": "Compendio de las contribuciones de uno de los matemáticos mexicanos más importantes del siglo XX, reconocido por sus trabajos en topología algebraica y las 'Operaciones de Adem'."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150531.jpg",
+            "titulo": "The E-completely regular reflection of topological spaces",
+            "autor": "G. Ervynck y P. Igodt",
+            "descripcion": "Artículo de investigación avanzada en el campo de la topología y la teoría de categorías, publicado por el Instituto de Matemáticas de la Katholieke Universiteit Leuven."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150328.jpg",
+            "titulo": "Sistema de Ecuaciones",
+            "autor": "Santiago López de Medrano",
+            "descripcion": "Un texto clásico de 1972 enfocado en la enseñanza del álgebra lineal y los métodos de resolución de sistemas, publicado por la Asociación Nacional de Universidades e Institutos de Enseñanza Superior."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150417.jpg",
+            "titulo": "Introduction to Partial Differential Equations and Boundary Value Problems",
+            "autor": "Rene Dennemeyer",
+            "descripcion": "Un tratado riguroso sobre ecuaciones diferenciales parciales y problemas de contorno, fundamental para entender fenómenos físicos como la conducción de calor y la propagación de ondas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150433.jpg",
+            "titulo": "Variable Compleja",
+            "autor": "George Pólya y Gordon Latta",
+            "descripcion": "Una introducción intuitiva y elegante al análisis complejo, escrita por uno de los grandes maestros de la resolución de problemas matemáticos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150345.jpg",
+            "titulo": "Differential Topology",
+            "autor": "Victor Guillemin y Alan Pollack",
+            "descripcion": "Un texto fundamental del MIT que introduce la topología diferencial a través de un enfoque visual y moderno, centrándose en variedades y aplicaciones suaves."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150212.jpg",
+            "titulo": "Homotopy Theory: An Introduction to Algebraic Topology",
+            "autor": "Brayton Gray",
+            "descripcion": "Monografía técnica de Academic Press que explora los fundamentos de la teoría de homotopía, pieza clave en la topología algebraica contemporánea."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150501.jpg",
+            "titulo": "La Estructura de los Dendroides Suaves",
+            "autor": "Sergio Macías Álvarez",
+            "descripcion": "Publicación de la Sociedad Matemática Mexicana que profundiza en la teoría de continuos y la topología de conjuntos específicos conocidos como dendroides."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150520.jpg",
+            "titulo": "General Topology and its Applications",
+            "autor": "Varios Autores (UNAM)",
+            "descripcion": "Memorias de la 13ª Conferencia de Verano sobre Topología General, celebrada en la Ciudad de México en 1998, recopilando investigaciones internacionales de vanguardia."
+        }
+    ],
+    "enseñanza": [
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150454.jpg",
+            "titulo": "Uso de Tecnología en Educación Matemática",
+            "autor": "José Carlos Cortés Zavala (Coordinador)",
+            "descripcion": "Recopilación de investigaciones y propuestas del año 2010 sobre la integración de herramientas digitales y software especializado en la enseñanza de las matemáticas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150506.jpg",
+            "titulo": "Educación Matemática (Vol. 5, No. 3)",
+            "autor": "Grupo Editorial Iberoamérica",
+            "descripcion": "Revista académica dedicada a la difusión de estrategias pedagógicas y teorías del aprendizaje específicas para el área de matemáticas en niveles medio y superior."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_150301.jpg",
+            "titulo": "Maestría en Enseñanza de las Ciencias",
+            "autor": "Universidad de Guadalajara (Dirección de Desarrollo Académico)",
+            "descripcion": "Documento institucional de 1990 que detalla el proyecto curricular y los objetivos académicos para la formación de docentes especializados en ciencias en la UDG."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153949.jpg",
+            "titulo": "Educación Matemática Vol. 2 No. 2",
+            "autor": "Varios (Iberoamérica)",
+            "descripcion": "Revista académica que explora temas como la geometría analítica, superficies recursivas y la enseñanza de las matemáticas en la era moderna."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_134821_1.jpg",
+            "titulo": "Great Ideas of Modern Mathematics: Their Nature and Use",
+            "autor": "Jagjit Singh",
+            "descripcion": "Un clásico de la divulgación que explica conceptos como la teoría de grupos, la lógica y la estadística de manera accesible para el lector no especializado."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_134838_1.jpg",
+            "titulo": "Dublineses / Retrato del artista adolescente",
+            "autor": "James Joyce",
+            "descripcion": "Dos obras fundamentales de la literatura del siglo XX que exploran la parálisis social de Dublín y la evolución espiritual y artística de Stephen Dedalus."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133912_1.jpg",
+            "titulo": "On Ideal Theory in Banach and Topological Algebras",
+            "autor": "W. Zelazko",
+            "descripcion": "Monografía técnica que explora la estructura de ideales en álgebras de Banach, un tema central en el análisis funcional y la teoría de operadores."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_134014_1.jpg",
+            "titulo": "Espacios Simplécticos sobre Beta-Anillos",
+            "autor": "Emiliano Fernández Bermejo",
+            "descripcion": "Un estudio especializado sobre geometría simpléctica y anillos de Hermite, enfocado en las transvecciones y la estructura algebraica de estos espacios."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_134124_1.jpg",
+            "titulo": "Caminatas Aleatorias y Movimiento Browniano",
+            "autor": "Diego Bricio Hernández",
+            "descripcion": "Introducción rigurosa a los procesos estocásticos, analizando la transición de caminos discretos al movimiento continuo, fundamental en probabilidad y física matemática."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_134132_1.jpg",
+            "titulo": "Introducción a la Teoría de las Clases Características",
+            "autor": "Audun Holme",
+            "descripcion": "Texto de geometría algebraica que aborda las herramientas necesarias para medir la \"torsión\" de haces vectoriales sobre variedades algebraicas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_134139_1.jpg",
+            "titulo": "On Polarized Varieties",
+            "autor": "Teruhisa Matsusaka",
+            "descripcion": "Investigación avanzada sobre variedades algebraicas dotadas de una estructura de polarización, un tema clave en la clasificación de superficies y variedades de dimensiones superiores."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_154003.jpg",
+            "titulo": "Juegos Mentales",
+            "autor": "Antonio Lamar",
+            "descripcion": "Una colección de acertijos y desafíos diseñados para ejercitar la percepción, la agilidad mental y el ingenio a través de problemas de lógica y razonamiento lateral."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132948_1.jpg",
+            "titulo": "La formación del espíritu científico",
+            "autor": "Gaston Bachelard",
+            "descripcion": "Un clásico de la epistemología que define el concepto de \"obstáculo epistemológico\" y cómo el pensamiento científico debe romper con la opinión común."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132954_1.jpg",
+            "titulo": "La lógica de la investigación científica",
+            "autor": "Karl Popper",
+            "descripcion": "Obra fundamental del siglo XX que introduce el falsacionismo como criterio de demarcación científica, argumentando que una teoría es científica si puede ser refutada."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132523_1.jpg",
+            "titulo": "Metodología de la Investigación",
+            "autor": "R. Hernández Sampieri, C. Fernández Collado, P. Baptista Lucio",
+            "descripcion": "El manual de referencia por excelencia para estudiantes, cubriendo enfoques cuantitativos, cualitativos y mixtos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131935_1.jpg",
+            "titulo": "Cómo hacer una tesis",
+            "autor": "Huáscar Taborga",
+            "descripcion": "Un manual clásico y práctico que guía al estudiante a través de todas las etapas de la investigación académica, desde el plan hasta la redacción final."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131624_1.jpg",
+            "titulo": "Enseñanza de las Matemáticas con tecnología",
+            "autor": "Rafael Pantoja Rangel (Coordinador)",
+            "descripcion": "Lecturas sobre resolución de problemas y aprendizaje colaborativo mediado por herramientas tecnológicas en el contexto de los Institutos Tecnológicos."
+        }
+    ],
+    "medicina": [
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152409.jpg",
+            "titulo": "Tratado de Fisiología Médica",
+            "autor": "Guyton y Hall",
+            "descripcion": "El texto de fisiología más utilizado en el mundo, que explica cómo los diversos sistemas del cuerpo humano trabajan juntos para mantener la vida y la salud."
+        }
+    ],
+    "programacion": [
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152557.jpg",
+            "titulo": "A Comprehensive Approach to Genetic Algorithms in Optimization and Learning",
+            "autor": "Angel Kuri Morales",
+            "descripcion": "Un texto académico profundo que establece los fundamentos teóricos de la computación evolutiva, explicando cómo emular la selección natural para resolver problemas complejos de optimización."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152535.jpg",
+            "titulo": "Introduction to Algorithms (CLRS)",
+            "autor": "Cormen, Leiserson, Rivest y Stein",
+            "descripcion": "Ampliamente conocido como la \"biblia de la algoritmia\", este libro cubre de forma rigurosa y completa el diseño y análisis de algoritmos eficientes."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152550.jpg",
+            "titulo": "El Lenguaje de Programación C",
+            "autor": "Brian W. Kernighan y Dennis M. Ritchie",
+            "descripcion": "Escrito por los creadores del lenguaje, es el texto definitivo para entender la sintaxis y la potencia de C, estableciendo los estándares de la programación moderna."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_152025.jpg",
+            "titulo": "The Theory of Parsing, Translation, and Compiling (Vol. II: Compiling)",
+            "autor": "Alfred V. Aho y Jeffrey D. Ullman",
+            "descripcion": "Segunda parte de la obra fundamental sobre compiladores, centrada en las teorías y técnicas de optimización de código y generación de lenguaje de máquina eficiente."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132928_1.jpg",
+            "titulo": "Turing: La mente que inauguró la era de la computación",
+            "autor": "Colección Genios de las Matemáticas",
+            "descripcion": "Relato sobre la vida de Alan Turing, centrado en la creación de su máquina universal y su papel decisivo en la criptografía moderna."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133010_1.jpg",
+            "titulo": "Grupo de Estudio con la Industria y Cursos en Matemáticas Industriales",
+            "autor": "Alistair Fitt y Roberto Martínez-Villa (Eds.)",
+            "descripcion": "Documento que analiza la aplicación de modelos matemáticos avanzados para resolver problemas complejos en el sector industrial."
+        }
+    ],
+    "revistas": [
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133513_1.jpg",
+            "titulo": "Miscelánea Matemática No. 35",
+            "autor": "Sociedad Matemática Mexicana",
+            "descripcion": "Edición que incluye artículos sobre geodésicas, curvatura y una exploración gráfica de las transformaciones de Möbius."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133520_1.jpg",
+            "titulo": "Miscelánea Matemática No. 32 (Bernhard Riemann)",
+            "autor": "Sociedad Matemática Mexicana",
+            "descripcion": "Número especial conmemorativo del Año Internacional de las Matemáticas, destacando la influencia del análisis riemanniano en la ciencia actual."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133527_1.jpg",
+            "titulo": "Miscelánea Matemática No. 31 (Kurt Gödel)",
+            "autor": "Sociedad Matemática Mexicana",
+            "descripcion": "Volumen que rinde homenaje a la lógica matemática y los teoremas de incompletitud de Gödel, esenciales para los fundamentos de la matemática."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133556_1.jpg",
+            "titulo": "Miscelánea Matemática No. 24",
+            "autor": "Sociedad Matemática Mexicana",
+            "descripcion": "Contiene estudios sobre el problema mecánico de Abel y una introducción didáctica al Conjunto de Cantor."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133606_1.jpg",
+            "titulo": "Miscelánea Matemática No. 67",
+            "autor": "Sociedad Matemática Mexicana",
+            "descripcion": "Publicación contemporánea que analiza la programación lineal, trenzas y el teorema de Abel-Ruffini desde una perspectiva moderna."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133424_1.jpg",
+            "titulo": "La Figura Espectral de Operadores",
+            "autor": "C. Hernández, E. de Oteyza",
+            "descripcion": "Monografía técnica del Instituto de Matemáticas de la UNAM que profundiza en la teoría de operadores y el análisis de sus propiedades espectrales en espacios de Hilbert."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133342_1.jpg",
+            "titulo": "Anales del Instituto de Matemáticas Vol. 28",
+            "autor": "Varios (UNAM)",
+            "descripcion": "Publicación académica de 1988 que recopila investigaciones originales en diversas áreas de las matemáticas puras y aplicadas desarrolladas en México."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133400_1.jpg",
+            "titulo": "Anales del Instituto de Matemáticas Vol. 25",
+            "autor": "Varios (UNAM)",
+            "descripcion": "Volumen conmemorativo de 1985 que presenta avances significativos en teoría de números, topología y álgebra abstracta."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133416_1.jpg",
+            "titulo": "Anales del Instituto de Matemáticas Vol. 31",
+            "autor": "Varios (UNAM)",
+            "descripcion": "Edición de 1991 de la revista científica del Instituto de Matemáticas, enfocada en la difusión de resultados de investigación de alto nivel."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133438_1.jpg",
+            "titulo": "Miscelánea Matemática No. 49 (Darwin Matemático)",
+            "autor": "Sociedad Matemática Mexicana",
+            "descripcion": "Número especial que explora la relación entre la biología de sistemas, la evolución y las herramientas matemáticas aplicadas a las ciencias naturales."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133447_1.jpg",
+            "titulo": "Miscelánea Matemática No. 48",
+            "autor": "Sociedad Matemática Mexicana",
+            "descripcion": "Incluye artículos sobre la distribución espacial de poblaciones y una introducción didáctica al análisis armónico funcional."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133453_1.jpg",
+            "titulo": "Miscelánea Matemática No. 39",
+            "autor": "Sociedad Matemática Mexicana",
+            "descripcion": "Presenta estudios sobre superficies mínimas, la función Gamma y la clasificación de superálgebras de Lie asociadas a la representación adjunta."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133503_1.jpg",
+            "titulo": "Miscelánea Matemática No. 37",
+            "autor": "Sociedad Matemática Mexicana",
+            "descripcion": "Edición que aborda la transformada de Laplace en ingeniería y una revisión profunda del completamiento de Dedekind-MacNeille."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133238_1.jpg",
+            "titulo": "Bulletin of the American Mathematical Society Vol. 35",
+            "autor": "AMS",
+            "descripcion": "Revista de alto impacto que presenta encuestas expositivas sobre investigaciones matemáticas contemporáneas y reseñas de libros especializados."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133244_1.jpg",
+            "titulo": "Bulletin of the American Mathematical Society Vol. 33",
+            "autor": "AMS",
+            "descripcion": "Publicación de 1996 centrada en la difusión de nuevos teoremas y reportes de investigación en áreas críticas de la matemática pura."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133308_1.jpg",
+            "titulo": "Journal of the American Mathematical Society Vol. 7",
+            "autor": "AMS",
+            "descripcion": "Una de las revistas más prestigiosas del mundo, dedicada a artículos de investigación excepcionales en todas las áreas de las matemáticas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133221_1.jpg",
+            "titulo": "Journal of Mathematics of Kyoto University Vol. 43",
+            "autor": "Kyoto University",
+            "descripcion": "Publicación internacional japonesa que destaca por sus contribuciones en análisis complejo, geometría y física matemática."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133231_1.jpg",
+            "titulo": "Journal of Mathematics of Kyoto University Vol. 42",
+            "autor": "Kyoto University",
+            "descripcion": "Volumen de 2002 con investigaciones profundas sobre estructuras algebraicas y sistemas dinámicos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133250_1.jpg",
+            "titulo": "Morfismos: Comunicaciones Estudiantiles",
+            "autor": "Cinvestav",
+            "descripcion": "Revista del Departamento de Matemáticas del Cinvestav que busca fomentar la publicación de trabajos de alta calidad realizados por estudiantes de posgrado."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133044_1.jpg",
+            "titulo": "Boletín de la Sociedad Matemática Mexicana (Vol. 26, No. 1)",
+            "autor": "Sociedad Matemática Mexicana / Birkhäuser",
+            "descripcion": "Revista científica de alto impacto que publica investigaciones originales en todas las áreas de las matemáticas puras y aplicadas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133035_1.jpg",
+            "titulo": "Boletín de la Sociedad Matemática Mexicana (Vol. 26, No. 2)",
+            "autor": "Sociedad Matemática Mexicana / Birkhäuser",
+            "descripcion": "Segunda entrega del volumen 26, correspondiente a julio de 2020, con contribuciones académicas internacionales."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_133212_1.jpg",
+            "titulo": "Boletín de la Sociedad Matemática Mexicana (Vol. 26, No. 3)",
+            "autor": "Sociedad Matemática Mexicana / Birkhäuser",
+            "descripcion": "Número de cierre del volumen 26 (noviembre 2020), editado en colaboración con la prestigiosa editorial Birkhäuser."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131945_1.jpg",
+            "titulo": "RELIME: Revista Latinoamericana de Investigación en Matemática Educativa",
+            "autor": "Comité Latinoamericano de Matemática Educativa (CLAME)",
+            "descripcion": "Publicación líder en la región que difunde investigaciones teóricas y experimentales sobre la enseñanza y el aprendizaje de las matemáticas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131955_1.jpg",
+            "titulo": "Memorias: XVI Congreso Nacional de Enseñanza de las Matemáticas",
+            "autor": "Asociación Nacional de Profesores de Matemáticas (ANPM)",
+            "descripcion": "Compendio de ponencias y talleres presentados en Saltillo, Coahuila (2001), enfocados en la actualización docente y nuevas didácticas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132026_1.jpg",
+            "titulo": "Educación Matemática Vol. 3 No. 1",
+            "autor": "Grupo Editorial Iberoamérica",
+            "descripcion": "Revista especializada que ofrece recursos, artículos de reflexión y propuestas pedagógicas para el aula de matemáticas."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132042_1.jpg",
+            "titulo": "Educación Matemática Vol. 5 No. 2",
+            "autor": "Grupo Editorial Iberoamérica",
+            "descripcion": "Edición de agosto de 1993 que continúa la labor de difusión de estrategias didácticas para profesores de niveles medio y superior."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132106_1.jpg",
+            "titulo": "Educación Matemática Vol. 2 No. 3",
+            "autor": "Grupo Editorial Iberoamérica",
+            "descripcion": "Volumen histórico de diciembre de 1990 que aborda temas de resolución de problemas y uso de manipulativos en la enseñanza."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132114_1.jpg",
+            "titulo": "Laberintos & Infinitos No. 18",
+            "autor": "Alumnos de Matemáticas y Actuaría del ITAM",
+            "descripcion": "Revista de divulgación que presenta las matemáticas desde una perspectiva lúdica, cultural e interdisciplinaria, editada por estudiantes."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131803_1.jpg",
+            "titulo": "Revista de Matemática: Teoría y Aplicaciones",
+            "autor": "Universidad de Costa Rica (CIMPA)",
+            "descripcion": "Publicación científica que abarca investigaciones originales en matemática pura y aplicada, con especial énfasis en el desarrollo regional latinoamericano."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131820_1.jpg",
+            "titulo": "Anales del Instituto de Matemáticas Volumen 13",
+            "autor": "UNAM",
+            "descripcion": "Registro histórico de las investigaciones y avances producidos en el seno de la Universidad Nacional Autónoma de México en el año 1973."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131846_1.jpg",
+            "titulo": "Boletín de la Sociedad Matemática Mexicana (Vol. 10)",
+            "autor": "Sociedad Matemática Mexicana",
+            "descripcion": "Publicación especializada que presenta artículos de investigación de vanguardia en diversas áreas de las matemáticas superiores."
+        }
+    ],
+    "sociales": [
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153035.jpg",
+            "titulo": "Tras las vetas de la investigación cualitativa",
+            "autor": "Rebeca Mejía Arauz y Sergio Antonio Sandoval (Coords.)",
+            "descripcion": "Obra que explora metodologías para interpretar realidades sociales y experiencias humanas desde un enfoque práctico y reflexivo."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_153020.jpg",
+            "titulo": "Tragedia en tres actos",
+            "autor": "Agatha Christie",
+            "descripcion": "Un desafío para Hércules Poirot, quien debe descifrar un ingenioso plan criminal oculto tras una serie de muertes en reuniones sociales."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132704_1.jpg",
+            "titulo": "Literatura Universal Dos",
+            "autor": "Francisco J. de la Torre, Silvia Dufóo Maciel",
+            "descripcion": "Un recorrido por las obras y autores más influyentes de la historia, analizando su contexto y relevancia cultural."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_132715_1.jpg",
+            "titulo": "Lo que el viento se llevó II",
+            "autor": "Margaret Mitchell",
+            "descripcion": "La continuación de la épica saga familiar ambientada en el sur de Estados Unidos durante la Guerra de Secesión."
+        }
+    ],
+    "tesis": [
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_151342.jpg",
+            "titulo": "Propuesta de enseñanza de las ecuaciones diferenciales ordinarias con apoyo de la computadora",
+            "autor": "Jorge Alberto Torres Guillén",
+            "descripcion": "Tesis de maestría que explora metodologías pedagógicas integrando herramientas computacionales para facilitar el aprendizaje de ecuaciones diferenciales."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_151358.jpg",
+            "titulo": "Comparación numérica de esquemas para la solución del problema con condición de frontera de Dirichlet",
+            "autor": "María Griselda Ortiz Sánchez",
+            "descripcion": "Estudio técnico comparativo sobre algoritmos numéricos diseñados para resolver problemas de valores en la frontera, fundamentales en física matemática."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_151431.jpg",
+            "titulo": "Álgebras graduadas, el ejemplo del Álgebra de Rees",
+            "autor": "Magdiel Delgado Castañeda",
+            "descripcion": "Investigación en álgebra abstracta que analiza las propiedades y estructuras de las álgebras graduadas centrándose en el modelo de Rees."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_151443.jpg",
+            "titulo": "Algoritmo mixto para la estimación de áreas de funciones de probabilidad",
+            "autor": "José Guadalupe Paredes Beatriz",
+            "descripcion": "Desarrollo de un algoritmo especializado en el cálculo numérico de áreas bajo curvas de probabilidad, combinando distintos métodos estadísticos."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_151453.jpg",
+            "titulo": "El estadístico F vía el método de transformaciones de variables aleatorias",
+            "autor": "Cecilia Martínez Montañez",
+            "descripcion": "Un análisis comparativo y teórico sobre la obtención y aplicación del estadístico F utilizando transformaciones de variables aleatorias."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_151501.jpg",
+            "titulo": "Métodos multivariados en el estudio exploratorio para la evaluación sobre representaciones base de espacios vectoriales",
+            "autor": "Miriam Lizbeth Fernández Rodríguez",
+            "descripcion": "Aplicación de análisis multivariado para evaluar representaciones analíticas y geométricas en espacios vectoriales de dimensiones R2 y R3."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131907_1.jpg",
+            "titulo": "Una nueva prueba del Teorema de Levy-Steinitz",
+            "autor": "Francisco Vera Soria",
+            "descripcion": "Tesis académica presentada en la Facultad de Ciencias de la UdeG (1986) que propone una demostración alternativa para este teorema sobre la convergencia de series."
+        },
+        {
+            "src": "https://res.cloudinary.com/drkzon2ob/image/upload/IMG_20260129_131918_1.jpg",
+            "titulo": "Sobre la determinación finita de algunos gérmenes de función",
+            "autor": "Miguel Ángel Olmos Gómez",
+            "descripcion": "Trabajo de investigación de la Facultad de Ciencias de la UdeG (1986) que explora temas de análisis local y teoría de singularidades."
+        }
+    ]
+}

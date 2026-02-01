@@ -1,0 +1,207 @@
+/* CSS Reset & Variables */
+:root {
+    --bg-color: #faf9f6;
+    /* Off-white, paper-like */
+    --card-bg: #ffffff;
+    --text-main: #1c1c1c;
+    --text-muted: #5e5e5e;
+    --accent: #2d2d2d;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Outfit', sans-serif;
+    --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    --shadow-soft: 0 10px 30px -10px rgba(0, 0, 0, 0.05);
+    --shadow-hover: 0 20px 40px -10px rgba(0, 0, 0, 0.1);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    font-family: var(--font-body);
+    font-weight: 300;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Allow iframe body to not have double scrollbars or weird margins if needed */
+body.iframe-body {
+    overflow: hidden;
+    /* Let custom script handle height, prevent scrollbar inside iframe */
+    padding-top: 1rem;
+    /* Slight top padding */
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Header Styling */
+.site-header {
+    padding: 6rem 2rem 4rem;
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.category {
+    padding: 4rem 2rem 2rem;
+    /* Adjusted padding for better rhythm */
+    text-align: left;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 3.5rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.5rem;
+    color: var(--text-main);
+}
+
+.logo .italic {
+    font-style: italic;
+    font-weight: 400;
+}
+
+.tagline {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    font-weight: 400;
+    opacity: 0.8;
+}
+
+/* Main Layout */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 3rem 2rem;
+    padding: 0 2rem 6rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Iframe specific styling for parent */
+/* Iframe specific styling for parent - now using divs */
+.content-frame {
+    width: 100%;
+    border: none;
+    display: block;
+    /* transition: height 0.3s ease; */
+}
+
+/* Book Card */
+.book-card {
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    /* Uncomment to center text, but left align looks more modern for desc */
+    transition: var(--transition);
+    border-radius: 4px;
+    /* subtle radius */
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-image-wrapper {
+    width: 100%;
+    aspect-ratio: 2/3;
+    overflow: hidden;
+    border-radius: 8px;
+    /* Slightly softer corners for image */
+    box-shadow: var(--shadow-soft);
+    margin-bottom: 1.5rem;
+    transition: var(--transition);
+    position: relative;
+    background-color: #eee;
+    /* Placeholder while loading */
+}
+
+.book-card:hover .card-image-wrapper {
+    box-shadow: var(--shadow-hover);
+}
+
+.book-cover {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.book-card:hover .book-cover {
+    transform: scale(1.03);
+}
+
+.book-info {
+    padding: 0 0.5rem;
+}
+
+.book-title {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-main);
+    margin-bottom: 0.25rem;
+    line-height: 1.2;
+}
+
+.book-author {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    font-weight: 500;
+    margin-bottom: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.book-desc {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    opacity: 0.9;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Footer */
+.site-footer {
+    text-align: center;
+    padding: 4rem 2rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-top: 2rem;
+}
+
+/* Responsive specific adjustments */
+@media (max-width: 600px) {
+    .site-header {
+        padding: 4rem 1.5rem 3rem;
+    }
+
+    .logo {
+        font-size: 2.5rem;
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(auto-fill, minmax(100%, 1fr));
+        /* Full width on tiny screens, or... */
+        /* Better: generic grid handles it, but maybe slightly less gap */
+        gap: 2.5rem;
+    }
+}
